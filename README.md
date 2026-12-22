@@ -15,4 +15,4 @@ $\texttt{\color{#803910}la peace yay}$
 src=https://myimgs.org/storage/images/105517/userbox-h0pn4.png />
 
 <p align=center>
-<img width="600" height="350" alt="image" src=https://i.imgur.com/nlOPS0D.jpeg
+<img width="300" height="200" alt="image" src=https://i.imgur.com/LOj8Wmj.png />
